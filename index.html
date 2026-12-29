@@ -2,14 +2,15 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AN Apps — игры для Android</title>
+<title>AN-app studio — игры для Android</title>
 <meta name="description" content="Карточные игры и головоломки для Android. Выберите игру и скачайте её в RuStore.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f8f6ef;color:#162e29;font:17px/1.5 system-ui,sans-serif}
 main,header,footer{width:min(1060px,91%);margin:auto}
 header,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0;font-size:14px}
-header{border-bottom:1px solid #d5dad1}
+header{border-bottom:1px solid #d5dad1;flex-wrap:wrap;gap:4px 16px}
+@media(max-width:360px){header{flex-direction:column;align-items:flex-start;padding:16px 0}}
 strong{font-size:23px;letter-spacing:-1px}
 strong:before{content:'✦';color:#198068;margin-right:8px}
 h1{font-size:clamp(36px,6vw,74px);letter-spacing:-.055em;line-height:1.04;margin:clamp(36px,6vw,75px) 0 34px}
@@ -27,7 +28,7 @@ article+article a{background:#e2d9ff}
 article a:hover{background:white}
 a:focus-visible{outline:3px solid #ed815e;outline-offset:4px}
 </style>
-<header><strong>AN Apps</strong><span>Игры для Android</span></header>
+<header><strong>AN-app studio</strong><span>Игры для Android</span></header>
 <main>
 <h1>Во что сыграем?</h1>
 <section aria-label="Игры">
@@ -45,5 +46,5 @@ a:focus-visible{outline:3px solid #ed815e;outline-offset:4px}
 </article>
 </section>
 </main>
-<footer><span>AN Apps</span><a href="/app-ads.txt">app-ads.txt</a></footer>
+<footer><span>AN-app studio</span><a href="/app-ads.txt">app-ads.txt</a></footer>
 </html>
